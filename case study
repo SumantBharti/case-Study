@@ -1,0 +1,12 @@
+import numpy as np
+
+a = np.array([2, 3])
+b = np.array([4, 1])
+dot = np.dot(a, b)
+
+A = np.array([[1, 2], [3, 4]])
+x = np.array([5, 6])
+result = np.dot(A, x)
+
+print("Dot product of a and b:", dot)
+print("Result of A dot x:", result)
